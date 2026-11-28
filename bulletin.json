@@ -1,6 +1,13 @@
 {
-  "updated": "2026-11-28T21:45:47.320Z",
+  "updated": "2026-11-28T22:00:47.451Z",
   "stories": [
+    {
+      "title": "Welsh Government News: £500,000 to protect firefighters and strengthen resilience",
+      "url": "https://www.deeside.com/welsh-government-news-500000-to-protect-firefighters-and-strengthen-resilience/",
+      "date": "Sat, 28 Nov 2026 21:48:44 +0000",
+      "summary": "All three Fire and Rescue Services in Wales will receive funding to replace wildfire-specific personal protective equipment (PPE) used up this summer and build up stocks for future incidents. The allocation follows concerns raised about prolonged exposure to wildfire smoke at the First Minister’s Climate Change and Resilience Summit on 22 October. A review into",
+      "tag": "News"
+    },
     {
       "title": "Burst water main leaves parts of Pentre and Mancot with low pressure or no water",
       "url": "https://www.deeside.com/burst-water-main-leaves-parts-of-pentre-and-mancot-with-low-pressure-or-no-water/",
@@ -28,13 +35,6 @@
       "date": "Sat, 28 Nov 2026 11:41:08 +0000",
       "summary": "Part of Flint is without power this morning after an unplanned power cut, with SP Energy Networks aiming to restore supplies by 3.03pm.",
       "tag": "info"
-    },
-    {
-      "title": "Number in temporary housing in Flintshire up 88% in under three years as Wales total falls",
-      "url": "https://www.deeside.com/number-in-temporary-housing-in-flintshire-up-88-in-under-three-years-as-wales-total-falls/",
-      "date": "Sat, 28 Nov 2026 09:15:15 +0000",
-      "summary": "The number of people living in temporary accommodation in Flintshire has risen by 88% in less than three years, while the total across Wales has fallen. Welsh Government figures show 563 homeless people were in temporary housing in Flintshire at the end of August 2026. At the end of October 2023 the figure was 300.",
-      "tag": "Flintshire County Council"
     }
   ]
 }
