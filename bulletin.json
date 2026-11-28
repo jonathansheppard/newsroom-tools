@@ -1,6 +1,13 @@
 {
-  "updated": "2026-11-28T20:00:47.369Z",
+  "updated": "2026-11-28T20:15:47.264Z",
   "stories": [
+    {
+      "title": "Burst water main leaves parts of Pentre and Mancot with low pressure or no water",
+      "url": "https://www.deeside.com/burst-water-main-leaves-parts-of-pentre-and-mancot-with-low-pressure-or-no-water/",
+      "date": "Sat, 28 Nov 2026 20:10:02 +0000",
+      "summary": "Parts of Pentre and Mancot could have low water pressure or no water until midnight after a water main burst. The burst started at 6.45pm on Saturday 28 November and engineers have located the fault. The affected area covers Pentre, Mancot, Mancot Royal and part of Little Mancot, including Mancot Lane, Leaches Lane, Deiniol’s Road,",
+      "tag": "News"
+    },
     {
       "title": "Buckley water supply hit by burst main, Welsh Water expects fix by this evening",
       "url": "https://www.deeside.com/buckley-water-supply-hit-by-burst-main-welsh-water-expects-fix-by-this-evening/",
@@ -20,7 +27,7 @@
       "url": "https://www.deeside.com/power-cut-hits-part-of-flint-with-supply-due-back-by-3pm/",
       "date": "Sat, 28 Nov 2026 11:41:08 +0000",
       "summary": "Part of Flint is without power this morning after an unplanned power cut, with SP Energy Networks aiming to restore supplies by 3.03pm.",
-      "tag": "News"
+      "tag": "info"
     },
     {
       "title": "Number in temporary housing in Flintshire up 88% in under three years as Wales total falls",
@@ -28,13 +35,6 @@
       "date": "Sat, 28 Nov 2026 09:15:15 +0000",
       "summary": "The number of people living in temporary accommodation in Flintshire has risen by 88% in less than three years, while the total across Wales has fallen. Welsh Government figures show 563 homeless people were in temporary housing in Flintshire at the end of August 2026. At the end of October 2023 the figure was 300.",
       "tag": "Flintshire County Council"
-    },
-    {
-      "title": "Two drug drivers among five people arrested in South Flintshire in 24 hours",
-      "url": "https://www.deeside.com/two-drug-drivers-among-five-people-arrested-in-south-flintshire-in-24-hours/",
-      "date": "Sat, 28 Nov 2026 08:58:49 +0000",
-      "summary": "Police in South Flintshire made five arrests in 24 hours, including two drug drivers. North Wales Police’s South Flintshire team said it received 44 calls for service in that time. Nine were priority 0, which the team described as attended on lights  sirens. The other arrests were two for domestic-related assaults and one for",
-      "tag": "Police"
     }
   ]
 }
