@@ -1,6 +1,13 @@
 {
-  "updated": "2026-11-29T07:30:47.303Z",
+  "updated": "2026-11-29T07:45:47.496Z",
   "stories": [
+    {
+      "title": "Pentre and Mancot water problems run into Sunday after burst main",
+      "url": "https://www.deeside.com/burst-water-main-leaves-parts-of-pentre-and-mancot-with-low-pressure-or-no-water/",
+      "date": "Sun, 29 Nov 2026 06:10:02 +0000",
+      "summary": "Parts of Pentre and Mancot could have low water pressure or no water until late this morning after a burst water main. Welsh Water now expects the work to be finished by 11.59am on Sunday 29 November. Its earlier estimate was 11.59pm on Saturday. The burst started at 6.45pm on Saturday and engineers have located",
+      "tag": "News"
+    },
     {
       "title": "The Flintshire firm behind ID cards for NHS trusts, schools and hotels has a new home",
       "url": "https://www.deeside.com/the-flintshire-firm-behind-id-cards-for-nhs-trusts-schools-and-hotels-has-a-new-home/",
@@ -23,18 +30,11 @@
       "tag": "News"
     },
     {
-      "title": "Burst water main leaves parts of Pentre and Mancot with low pressure or no water",
-      "url": "https://www.deeside.com/burst-water-main-leaves-parts-of-pentre-and-mancot-with-low-pressure-or-no-water/",
-      "date": "Sat, 28 Nov 2026 20:10:02 +0000",
-      "summary": "Parts of Pentre and Mancot could have low water pressure or no water until midnight after a water main burst. The burst started at 6.45pm on Saturday 28 November and engineers have located the fault. The affected area covers Pentre, Mancot, Mancot Royal and part of Little Mancot, including Mancot Lane, Leaches Lane, Deiniol’s Road,",
-      "tag": "News"
-    },
-    {
       "title": "Buckley water supply hit by burst main, Welsh Water expects fix by this evening",
       "url": "https://www.deeside.com/buckley-water-supply-hit-by-burst-main-welsh-water-expects-fix-by-this-evening/",
       "date": "Sat, 28 Nov 2026 14:09:54 +0000",
       "summary": "Parts of Buckley could have low water pressure or no water until this evening after a water main burst. Welsh Water’s incident page gives a start time of 1.40pm today, Saturday 28 November. The affected area shown on its map runs along Mold Road from Mynydd Isa, through Prenbrigog and into Buckley. Streets inside the",
-      "tag": "News"
+      "tag": "info"
     }
   ]
 }
