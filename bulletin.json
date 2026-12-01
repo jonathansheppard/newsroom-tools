@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-01T05:45:47.367Z",
+  "updated": "2026-12-01T06:00:47.325Z",
   "stories": [
     {
       "title": "Some Deeside homes may have low pressure or no water after burst main this morning",
       "url": "https://www.deeside.com/some-deeside-homes-may-have-low-pressure-or-no-water-after-burst-main-this-morning/",
       "date": "Tue, 01 Dec 2026 05:42:50 +0000",
       "summary": "Homes in Shotton, Queensferry and Sandycroft may have low pressure or no water this morning after a burst water main. Welsh Water’s incident map shows the affected area running from Shotton and Higher Shotton through Queensferry and along Chester Road East to Sandycroft. The company lists the incident under Shotton. Its incident page shows the",
+      "tag": "News"
+    },
+    {
+      "title": "Reselling gig and match tickets for profit to become illegal",
+      "url": "https://www.deeside.com/reselling-gig-and-match-tickets-for-profit-to-become-illegal/",
+      "date": "Tue, 01 Dec 2026 04:43:55 +0000",
+      "summary": "Reselling tickets for gigs, sport, theatre and comedy for profit will be made illegal under a new law the UK Government says it will bring to Parliament within weeks. The Government had committed to publishing the bill only in draft form during this session of Parliament, but now says it will introduce it, meaning the",
       "tag": "News"
     },
     {
@@ -28,13 +35,6 @@
       "date": "Mon, 30 Nov 2026 20:43:04 +0000",
       "summary": "Paintings by four artists are on show in the rooms of a Victorian house in Caerwys until 20 December. Oriel Glasfryn Gallery’s Winter Exhibition 2026 is being held at Glasfryn Hall on South Street, with the artworks displayed throughout the rooms of the family home. The gallery was founded by landscape artist Dave Roberts and",
       "tag": "News"
-    },
-    {
-      "title": "South Flintshire police urge families to warn vulnerable relatives about courier fraud",
-      "url": "https://www.deeside.com/south-flintshire-police-urge-families-to-warn-vulnerable-relatives-about-courier-fraud/",
-      "date": "Mon, 30 Nov 2026 18:27:36 +0000",
-      "summary": "Police in south Flintshire are urging people to warn vulnerable family and friends after reports of courier fraud in the area. North Wales Police’s South Flintshire team said courier fraud is when a phone caller impersonates a trusted organisation and tricks the victim into handing their bank cards and PINs to a courier. In its",
-      "tag": "Police"
     }
   ]
 }
