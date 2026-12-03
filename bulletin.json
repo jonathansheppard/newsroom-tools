@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-03T10:15:47.556Z",
+  "updated": "2026-12-03T10:30:47.375Z",
   "stories": [
+    {
+      "title": "Train line disrupted after lorry hits bridge between Buckley and Penyffordd",
+      "url": "https://www.deeside.com/train-line-disrupted-after-lorry-hits-bridge-between-buckley-and-penyffordd/",
+      "date": "Thu, 03 Dec 2026 10:23:11 +0000",
+      "summary": "A lorry has hit a bridge on the Wrexham to Bidston railway line between Buckley and Penyffordd, Transport for Wales is reporting. Seven trains on the line have been cancelled so far today, two of them because of the bridge collision, according to the Deeside.com Wrexham to Bidston line tracker. The 10:03 from Wrexham General",
+      "tag": "News"
+    },
     {
       "title": "Flintshire bin collection dates change over Christmas and New Year",
       "url": "https://www.deeside.com/flintshire-bin-collection-dates-change-over-christmas-and-new-year/",
@@ -27,13 +34,6 @@
       "url": "https://www.deeside.com/five-wrexham-to-bidston-line-trains-cancelled-as-too-many-need-repairs-at-once/",
       "date": "Thu, 03 Dec 2026 09:13:44 +0000",
       "summary": "Five trains on the Wrexham to Bidston line have been cancelled today because of a shortage of trains. Transport for Wales (TfW) said more trains than usual needed repairs at the same time, leaving fewer to run between Wrexham Central and Bidston in both directions. The first cancellation was the 6.22am from Wrexham General to",
-      "tag": "News"
-    },
-    {
-      "title": "Mold Christmas Market returns on Sunday with more than 100 stalls and a new children’s area",
-      "url": "https://www.deeside.com/mold-christmas-market-returns-on-sunday-with-more-than-100-stalls-and-a-new-childrens-area/",
-      "date": "Thu, 03 Dec 2026 08:45:37 +0000",
-      "summary": "Mold Christmas Market returns on Sunday with more than 100 stalls, live music on Daniel Owen Square and a new children’s area where families can meet Father Christmas. The market runs from 10am to 5pm on Sunday 6 December, with stalls along the High Street, Earl Road, Daniel Owen Precinct and Daniel Owen Square. Mold",
       "tag": "News"
     }
   ]
