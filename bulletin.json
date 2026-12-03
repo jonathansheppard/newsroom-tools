@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T07:30:47.784Z",
+  "updated": "2026-12-03T07:45:47.481Z",
   "stories": [
     {
       "title": "Flintshire drivers paying under 150p for unleaded as RAC reports record monthly drop",
@@ -16,13 +16,6 @@
       "tag": "Flintshire County Council"
     },
     {
-      "title": "Wrexham University offers free engineering degree apprenticeships for February 2027 intake",
-      "url": "https://www.deeside.com/wrexham-university-offers-free-engineering-degree-apprenticeships-for-february-2027-intake/",
-      "date": "Thu, 03 Dec 2026 06:27:19 +0000",
-      "summary": "Engineering workers in Wales can study for a degree for free while staying in their full-time job, with Wrexham University offering funded places from February. The university has a limited number of fully funded places for its February 2027 intake on two courses, BEng (Hons) Mechanical Engineering with Manufacturing and BEng (Hons) Electrical Engineering with",
-      "tag": "News"
-    },
-    {
       "title": "Comedian Chris McCausland to play Chester, Llandudno and Wrexham in January 2028",
       "url": "https://www.deeside.com/comedian-chris-mccausland-to-play-chester-llandudno-and-wrexham-in-january-2028/",
       "date": "Thu, 03 Dec 2026 06:17:21 +0000",
@@ -34,6 +27,13 @@
       "url": "https://www.deeside.com/ruby-wax-nigel-owens-and-welsh-national-opera-among-2027-shows-on-sale-at-theatr-clwyd/",
       "date": "Thu, 03 Dec 2026 06:13:35 +0000",
       "summary": "Theatr Clwyd's own productions of A Doll's House, The Secret Garden and The Last Train for Hope are on sale alongside comedy, opera and touring plays.",
+      "tag": "info"
+    },
+    {
+      "title": "Storyhouse puts next year’s Christmas show on sale before Rapunzel opens",
+      "url": "https://www.deeside.com/storyhouse-puts-next-years-christmas-show-on-sale-before-rapunzel-opens/",
+      "date": "Thu, 03 Dec 2026 06:09:46 +0000",
+      "summary": "Hadestown, a return for SIX and Everybody's Talking About Jamie head a 2027 programme that also includes Jack Dee, Russell Howard and Nigel Kennedy.",
       "tag": "info"
     }
   ]
