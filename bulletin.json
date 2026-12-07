@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-07T17:30:47.426Z",
+  "updated": "2026-12-07T17:45:47.267Z",
   "stories": [
+    {
+      "title": "Joe  The Juice opens its first Chester store on Bridge Street",
+      "url": "https://www.deeside.com/joe-the-juice-opens-its-first-chester-store-on-bridge-street/",
+      "date": "Mon, 07 Dec 2026 17:33:57 +0000",
+      "summary": "The Copenhagen-born juice and coffee chain has taken two floors of a Grade II listed building on the Rows on a 10 year lease.",
+      "tag": "info"
+    },
     {
       "title": "A5104 closed near Treuddyn after collision",
       "url": "https://www.deeside.com/a5104-closed-near-treuddyn-after-collision/",
@@ -28,13 +35,6 @@
       "date": "Mon, 07 Dec 2026 16:01:30 +0000",
       "summary": "Incoming calls to the all-Wales helpline for domestic abuse and sexual violence rose by 24% last year, a Welsh Government report shows. The figures are in the Welsh Government’s annual progress report on violence against women, domestic abuse and sexual violence, published on Monday. The Live Fear Free helpline, run by Welsh Women’s Aid, handled",
       "tag": "News"
-    },
-    {
-      "title": "Flintshire councillors to discuss higher car park charges from April 2027",
-      "url": "https://www.deeside.com/flintshire-councillors-to-discuss-higher-car-park-charges-from-april-2027/",
-      "date": "Mon, 07 Dec 2026 15:29:12 +0000",
-      "summary": "Parking in Flintshire County Council car parks could cost more from April, with all-day charges going from £2 to £3, under plans going before councillors this week. The rise would hit car parks in Buckley, Connah’s Quay, Holywell, Queensferry, Shotton, Flint and Mold. The council says the new charges would bring in an extra £328,000",
-      "tag": "Flintshire County Council"
     }
   ]
 }
