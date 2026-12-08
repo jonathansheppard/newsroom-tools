@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-08T13:15:47.495Z",
+  "updated": "2026-12-08T13:30:47.761Z",
   "stories": [
+    {
+      "title": "Doctors warn NHS Wales plan to move care closer to home needs staff and funding",
+      "url": "https://www.deeside.com/doctors-warn-nhs-wales-plan-to-move-care-closer-to-home-needs-staff-and-funding/",
+      "date": "Tue, 08 Dec 2026 13:16:45 +0000",
+      "summary": "Doctors have warned that Welsh Government plans to move more NHS care out of hospitals and closer to people’s homes will need more staff and sustained funding to work. The Welsh Government says its National Clinical Services Plan, the first of its kind for the NHS in Wales, will be published in the spring as",
+      "tag": "Health"
+    },
     {
       "title": "Wrexham University’s free engineering degrees: who can apply and what you’d study",
       "url": "https://www.deeside.com/wrexham-universitys-free-engineering-degrees-who-can-apply-and-what-youd-study/",
@@ -28,13 +35,6 @@
       "date": "Tue, 08 Dec 2026 11:26:02 +0000",
       "summary": "Reports to North Wales Police involving artificial intelligence (AI) have quadrupled this year. The force recorded 52 reports with AI mentioned in the summary between January and 4 December 2026, up from 13 in 2025 and five in 2024. The figures were released by North Wales Police in response to a Freedom of Information request.",
       "tag": "Police"
-    },
-    {
-      "title": "Caerwys Car Show raises £5,300 for Wales Air Ambulance",
-      "url": "https://www.deeside.com/caerwys-car-show-raises-5300-for-wales-air-ambulance/",
-      "date": "Tue, 08 Dec 2026 10:20:58 +0000",
-      "summary": "Clwyd Practical Classics raised £10,600 at July's show, shared between the air ambulance and St Kentigern Hospice.",
-      "tag": "News"
     }
   ]
 }
