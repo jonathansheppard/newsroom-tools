@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-14T06:00:48.270Z",
+  "updated": "2026-12-14T06:15:47.372Z",
   "stories": [
+    {
+      "title": "Flintshire roadworks this week: Penyffordd, Pantymwyn, Rhydymwyn and the A55",
+      "url": "https://www.deeside.com/drivers-in-penyffordd-face-weeks-of-disruption-with-terrace-lane-closed-for-water-works-until-29-january-traffic-is-being-diverted-along-lower-mountain-road-while-hafren-dyfrdwy-carries-out-the-work/",
+      "date": "Mon, 14 Dec 2026 06:08:08 +0000",
+      "summary": "Drivers in Penyffordd face weeks of disruption, with Terrace Lane closed for water works until 29 January. Traffic is being diverted along Lower Mountain Road while Hafren Dyfrdwy carries out the work, according to Flintshire County Council’s roadworks bulletin for 11 to 18 December. The water company also has the service road off Chester Road",
+      "tag": "Transport"
+    },
     {
       "title": "Baby rhino takes first steps in front of visitors at Chester Zoo!",
       "url": "https://www.deeside.com/baby-rhino-takes-first-steps-in-front-of-visitors-at-chester-zoo/",
@@ -27,13 +34,6 @@
       "url": "https://www.deeside.com/new-parents-urged-to-claim-child-benefit-in-time-for-christmas/",
       "date": "Sun, 13 Dec 2026 22:20:33 +0000",
       "summary": "HMRC says claims can be paid in as little as three days, but can only be backdated for 12 weeks.",
-      "tag": "News"
-    },
-    {
-      "title": "NRW investigation traces staff data breach to hidden spreadsheet worksheets",
-      "url": "https://www.deeside.com/nrw-investigation-traces-staff-data-breach-to-hidden-spreadsheet-worksheets/",
-      "date": "Sun, 13 Dec 2026 22:20:08 +0000",
-      "summary": "Natural Resources Wales has said the risk of harm to staff whose diversity details were published in a spreadsheet is low, after its investigation into the data breach concluded. The breach affected people employed by NRW between April 2013 and March 2018. The spreadsheet may have included diversity monitoring details such as ethnicity, disability status,",
       "tag": "News"
     }
   ]
