@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-15T11:00:47.566Z",
+  "updated": "2026-12-15T11:15:47.815Z",
   "stories": [
+    {
+      "title": "Contract advertised for work on Knauf’s planned £200m insulation factory in Deeside",
+      "url": "https://www.deeside.com/contract-advertised-for-work-on-knaufs-planned-200m-insulation-factory-in-deeside/",
+      "date": "Tue, 15 Dec 2026 11:14:47 +0000",
+      "summary": "Knauf Insulation is looking for a firm to install the mechanical and electrical systems at its planned £200m factory on Deeside Industrial Park. The contract was advertised on Tuesday on Sell2Wales, the Welsh Government’s contracts website. Firms have until 4pm on Friday 29 January to bid, and Knauf expects to award the work on 22",
+      "tag": "Business"
+    },
+    {
+      "title": "Senedd members warn AI must not come at the expense of Welsh workers and vulnerable people",
+      "url": "https://www.deeside.com/senedd-members-warn-ai-must-not-come-at-the-expense-of-welsh-workers-and-vulnerable-people/",
+      "date": "Tue, 15 Dec 2026 11:01:26 +0000",
+      "summary": "Senedd Members from across the political spectrum have called for strict safeguards to ensure artificial intelligence supports Welsh workers rather than replacing them. Innovation must not come at the expense of human dignity, Conservative MS Sam Rowlands warned during a Senedd debate on the future of AI in Wales. Speaking on Wednesday December 9, the",
+      "tag": "Senedd"
+    },
     {
       "title": "Planters fitted around Flint church to slow rainwater into drains after storms",
       "url": "https://www.deeside.com/planters-fitted-around-flint-church-to-slow-rainwater-into-drains-after-storms/",
@@ -21,20 +35,6 @@
       "date": "Tue, 15 Dec 2026 10:53:12 +0000",
       "summary": "The Pudding Compartment borrowed £75,000 for new ovens and mixers, while The Installation Exchange used £25,000 to develop its software.",
       "tag": "Business"
-    },
-    {
-      "title": "Final uranium powder transfer to Capenhurst completed after more than 60 years",
-      "url": "https://www.deeside.com/final-uranium-powder-transfer-to-capenhurst-completed-after-more-than-60-years/",
-      "date": "Tue, 15 Dec 2026 10:00:07 +0000",
-      "summary": "The last transfer of uranium powder from Sellafield to a nuclear site at nearby Capenhurst has taken place, ending a programme that ran for more than 60 years. Capenhurst holds more than 95 per cent of the uranium looked after by the Nuclear Decommissioning Authority (NDA), which manages about 70,000 tonnes in all. That figure",
-      "tag": "News"
-    },
-    {
-      "title": "Flintshire sees biggest percentage rise in unemployment claimants in north Wales",
-      "url": "https://www.deeside.com/flintshire-sees-biggest-percentage-rise-in-unemployment-claimants-in-north-wales/",
-      "date": "Tue, 15 Dec 2026 08:52:11 +0000",
-      "summary": "The number of people in Flintshire claiming unemployment-related benefits has risen by almost 10% in a year, the biggest percentage rise in north Wales. Office for National Statistics (ONS) figures published today show 2,880 people in the county were on the claimant count in November, up 260 on the same month last year. That compares",
-      "tag": "News"
     }
   ]
 }
