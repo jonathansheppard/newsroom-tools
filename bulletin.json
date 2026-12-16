@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-16T09:30:47.557Z",
+  "updated": "2026-12-16T09:45:47.424Z",
   "stories": [
+    {
+      "title": "Police to use live facial recognition in Chester city centre today",
+      "url": "https://www.deeside.com/police-to-use-live-facial-recognition-in-chester-city-centre-today/",
+      "date": "Wed, 16 Dec 2026 09:42:17 +0000",
+      "summary": "Police facial recognition cameras will be back in Chester city centre today, after scanning more than 100,000 faces there this year with no arrests recorded. Cheshire Constabulary said the cameras will be used on Wednesday, 16 December to help find people wanted by police, outstanding suspects and those who pose a risk to the public.",
+      "tag": "Police"
+    },
+    {
+      "title": "Flintshire’s £5.66m road repair scheme in doubt, Senedd hears",
+      "url": "https://www.deeside.com/flintshires-5-66m-road-repair-scheme-in-doubt-senedd-hears/",
+      "date": "Wed, 16 Dec 2026 09:31:15 +0000",
+      "summary": "The First Minister has not said whether a scheme that paid for £5.66m of road repairs in Flintshire will continue, after being challenged in the Senedd on Tuesday (15 December). Welsh Labour leader Ken Skates (Fflint Wrecsam) said it appeared the Welsh Government was about to pull the plug on the local government borrowing initiative.",
+      "tag": "Flintshire County Council"
+    },
     {
       "title": "Man who died at Wrexham Maelor should have had emergency surgery, ombudsman finds",
       "url": "https://www.deeside.com/man-who-died-at-wrexham-maelor-should-have-had-emergency-surgery-ombudsman-finds/",
@@ -21,20 +35,6 @@
       "date": "Wed, 16 Dec 2026 08:37:37 +0000",
       "summary": "Plans to partly knock down and rebuild the clubhouse at Point of Ayr Holiday Park in Talacre, with a new pool, arcade and sports lounge, have been approved. Flintshire County Council gave Lyons Holiday Parks permission on Tuesday, a week after Natural Resources Wales raised concerns about flood risk at the site. The decision was",
       "tag": "Business"
-    },
-    {
-      "title": "Last wings for original Airbus A330 due to be assembled at Broughton",
-      "url": "https://www.deeside.com/last-wings-for-original-airbus-a330-due-to-be-assembled-at-broughton/",
-      "date": "Wed, 16 Dec 2026 08:29:46 +0000",
-      "summary": "GKN Aerospace has delivered its final wing assembly for the older A330, a tanker aircraft whose wings will be completed at the Flintshire plant.",
-      "tag": "Business"
-    },
-    {
-      "title": "Flintshire Council overspent on adult residential care by £4.3m in three years, auditors find",
-      "url": "https://www.deeside.com/flintshire-council-overspent-on-adult-residential-care-by-4-3m-in-three-years-auditors-find/",
-      "date": "Wed, 16 Dec 2026 08:25:29 +0000",
-      "summary": "Flintshire County Council has overspent on residential care for adults by more than £4.3m in three years, and auditors say it does not use data effectively to plan the budget. A report by Audit Wales, published this week, found the council plans for rising prices but does not forecast changes in demand to the same",
-      "tag": "Flintshire County Council"
     }
   ]
 }
