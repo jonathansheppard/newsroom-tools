@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-17T11:15:47.501Z",
+  "updated": "2026-12-17T11:30:47.918Z",
   "stories": [
+    {
+      "title": "Two Wrexham to Bidston trains cancelled and no trains to Holyhead today",
+      "url": "https://www.deeside.com/two-wrexham-to-bidston-trains-cancelled-and-no-trains-to-holyhead-today/",
+      "date": "Thu, 17 Dec 2026 11:23:30 +0000",
+      "summary": "Three trains on the Wrexham to Bidston line have been cancelled this morning.",
+      "tag": "News"
+    },
     {
       "title": "More than 47,000 Flintshire homes to get £100 energy payment from 18 January",
       "url": "https://www.deeside.com/more-than-47000-flintshire-homes-to-get-100-energy-payment-from-18-january/",
@@ -28,13 +35,6 @@
       "date": "Thu, 17 Dec 2026 09:52:40 +0000",
       "summary": "Volunteers from the search and rescue team covering Flintshire helped bring a seriously injured scrambler off Tryfan last week, nine hours after the call for help. The casualty had fallen 20 metres from near the top of the mountain’s North Tower climb and landed on a ledge. North East Wales Search and Rescue (NEWSAR) was",
       "tag": "News"
-    },
-    {
-      "title": "Liverpool FC and Lakeland tell customers their details may have been accessed",
-      "url": "https://www.deeside.com/liverpool-fc-and-lakeland-tell-customers-their-details-may-have-been-accessed/",
-      "date": "Thu, 17 Dec 2026 09:15:34 +0000",
-      "summary": "Names, addresses and order details may have been accessed, but both say passwords and payment details were not.",
-      "tag": "info"
     }
   ]
 }
