@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-17T09:15:47.588Z",
+  "updated": "2026-12-17T09:30:47.811Z",
   "stories": [
+    {
+      "title": "Liverpool FC and Lakeland tell customers their details may have been accessed",
+      "url": "https://www.deeside.com/liverpool-fc-and-lakeland-tell-customers-their-details-may-have-been-accessed/",
+      "date": "Thu, 17 Dec 2026 09:15:34 +0000",
+      "summary": "Names, addresses and order details may have been accessed, but both say passwords and payment details were not.",
+      "tag": "info"
+    },
     {
       "title": "Empty Flint Trade Zone unit can become padel centre as plans approved",
       "url": "https://www.deeside.com/empty-flint-trade-zone-unit-can-become-padel-centre-as-plans-approved/",
@@ -26,14 +33,7 @@
       "title": "Ministers lose vote over cuts to teenagers’ job scheme",
       "url": "https://www.deeside.com/ministers-lose-vote-over-cuts-to-teenagers-job-scheme/",
       "date": "Wed, 16 Dec 2026 22:36:19 +0000",
-      "summary": "The Senedd has voted to reverse cuts to a scheme that helps teenagers into work, on the day figures showed it took on fewer than half as many new starters this summer as a year earlier. Members voted 49 to 41 on Wednesday (16 December) for a Welsh Labour motion calling on the Welsh Government",
-      "tag": "News"
-    },
-    {
-      "title": "North Wales Police warning after three reports of blackmail over intimate images",
-      "url": "https://www.deeside.com/north-wales-police-warning-after-three-reports-of-blackmail-over-intimate-images/",
-      "date": "Wed, 16 Dec 2026 22:28:25 +0000",
-      "summary": "Victims were befriended on TikTok or Snapchat, then moved on to Telegram. Police say do not pay and report it straight away.",
+      "summary": "The Senedd has called on ministers to reverse cuts to a scheme that helps teenagers into work, on the day figures showed its new starters had more than halved in a year. Members voted 49 to 41 on Wednesday (16 December) for a Welsh Labour motion calling on the Welsh Government to put the money",
       "tag": "News"
     }
   ]
