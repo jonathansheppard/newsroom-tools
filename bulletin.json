@@ -1,12 +1,26 @@
 {
-  "updated": "2026-12-18T08:30:49.842Z",
+  "updated": "2026-12-18T08:45:49.045Z",
   "stories": [
+    {
+      "title": "Train fault cancels Wrexham to Bidston services, with disruption until 10:20",
+      "url": "https://www.deeside.com/train-fault-cancels-wrexham-to-bidston-services-with-disruption-until-1020/",
+      "date": "Fri, 18 Dec 2026 08:35:33 +0000",
+      "summary": "Trains on the Wrexham to Bidston line have been cancelled this morning after a fault on one of the line’s trains. Transport for Wales (TfW) listed four services as cancelled: the 07:22 and 08:05 from Bidston to Wrexham, and the 08:29 and 09:17 from Wrexham to Bidston. Network Rail’s train running records showed two of",
+      "tag": "Transport"
+    },
     {
       "title": "Wet wipes containing plastic banned from sale in Wales from today",
       "url": "https://www.deeside.com/wet-wipes-containing-plastic-banned-from-sale-in-wales-from-today/",
       "date": "Fri, 18 Dec 2026 02:04:50 +0000",
       "summary": "Shops in Flintshire can no longer sell wet wipes containing plastic from today, Friday 18 December. Plastic-free and reusable wipes can still be sold. Wales is the first UK nation to bring in the ban, five months before England. It covers baby wipes, moist toilet tissue, make-up removal wipes, antibacterial hand wipes and household cleaning",
       "tag": "News"
+    },
+    {
+      "title": "Investment Zone pays for new post linking Flintshire schools with local manufacturers",
+      "url": "https://www.deeside.com/investment-zone-pays-for-new-post-linking-flintshire-schools-with-local-manufacturers/",
+      "date": "Fri, 18 Dec 2026 00:01:13 +0000",
+      "summary": "Lorna Langton has been appointed to help pupils learn about careers in advanced manufacturing before they choose subjects, college or training.",
+      "tag": "Business"
     },
     {
       "title": "St Martin’s Way viaduct in Chester cut to one lane each way after structural weaknesses found",
@@ -20,20 +34,6 @@
       "url": "https://www.deeside.com/call-to-backdate-jades-law-as-it-comes-into-force-without-covering-murdered-shotton-mums-children/",
       "date": "Thu, 17 Dec 2026 22:43:07 +0000",
       "summary": "A new law named after murdered Shotton mum Jade Ward comes into force on Friday, to stop a parent who murders their child’s other parent from controlling that child’s life from prison. Under Jade’s Law, a parent convicted of murdering their child’s other parent will automatically be barred from making decisions about that child without",
-      "tag": "News"
-    },
-    {
-      "title": "Tension over asylum housing added to Flintshire council’s list of main risks",
-      "url": "https://www.deeside.com/tension-over-asylum-housing-added-to-flintshire-councils-list-of-main-risks/",
-      "date": "Thu, 17 Dec 2026 22:42:22 +0000",
-      "summary": "The council says no significant issues were reported over the summer, and the Home Office is in charge of the housing.",
-      "tag": "News"
-    },
-    {
-      "title": "‘Nothing’s off the table’ on Flintshire Red Route, says transport minister",
-      "url": "https://www.deeside.com/nothings-off-the-table-on-flintshire-red-route-says-transport-minister/",
-      "date": "Thu, 17 Dec 2026 22:20:59 +0000",
-      "summary": "The A55 to Deeside road, scrapped in 2023, is not in the Welsh Government's current programme, but Mark Hooper did not rule it out.",
       "tag": "News"
     }
   ]
