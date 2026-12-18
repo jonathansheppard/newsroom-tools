@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-18T12:00:48.045Z",
+  "updated": "2026-12-18T12:15:47.779Z",
   "stories": [
+    {
+      "title": "A55 collision causes delays westbound between Northop and Halkyn",
+      "url": "https://www.deeside.com/a55-collision-causes-delays-westbound-between-northop-and-halkyn/",
+      "date": "Fri, 18 Dec 2026 12:09:27 +0000",
+      "summary": "A collision has been reported on the A55 westbound between junction 33 at Northop and junction 32B at Halkyn. Traffic Wales said: Delays starting to develop in the area. Junction 33 is the Northop turn-off for Flint and Mold. Traffic Wales also said: Traffic officers en route. Posts on social media suggest more than one",
+      "tag": "News"
+    },
     {
       "title": "Facial recognition cameras in Chester lead to arrest of registered sex offender",
       "url": "https://www.deeside.com/facial-recognition-cameras-in-chester-lead-to-arrest-of-registered-sex-offender/",
@@ -28,13 +35,6 @@
       "date": "Fri, 18 Dec 2026 10:12:45 +0000",
       "summary": "People taking warfarin should not eat cranberry products or drink cranberry juice this Christmas, the UK’s medicines regulator has warned. The Medicines and Healthcare products Regulatory Agency (MHRA) said cranberries might increase the chances of bruising and bleeding for people on warfarin, which is used to prevent and treat blood clots. It has issued festive",
       "tag": "info"
-    },
-    {
-      "title": "Uniper criticises Government over time taken on Connah’s Quay power station",
-      "url": "https://www.deeside.com/uniper-criticises-government-over-time-taken-on-connahs-quay-power-station/",
-      "date": "Fri, 18 Dec 2026 10:01:55 +0000",
-      "summary": "Mike Lockett, head of Uniper in the UK, told Energy Voice the company did not fully understand why its carbon capture plant was dropped from HyNet talks.",
-      "tag": "News"
     }
   ]
 }
