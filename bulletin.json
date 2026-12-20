@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-20T09:15:47.688Z",
+  "updated": "2026-12-20T09:30:47.950Z",
   "stories": [
+    {
+      "title": "M53 closed northbound between Cheshire Oaks and Ellesmere Port due to police incident",
+      "url": "https://www.deeside.com/m53-closed-northbound-between-cheshire-oaks-and-ellesmere-port-due-to-police-incident/",
+      "date": "Sun, 20 Dec 2026 09:24:43 +0000",
+      "summary": "The M53 is closed northbound between junction 10 at Cheshire Oaks and junction 9 at Ellesmere Port because of a police incident. National Highways said the closure is due to an ongoing Cheshire police led incident. Cheshire Police and North West Ambulance Service are at the scene. National Highways traffic officers are helping with closures",
+      "tag": "News"
+    },
     {
       "title": "Deeside food waste plant set for environmental permit with conditions",
       "url": "https://www.deeside.com/deeside-food-waste-plant-set-for-environmental-permit-with-conditions/",
@@ -28,13 +35,6 @@
       "date": "Sat, 19 Dec 2026 22:43:27 +0000",
       "summary": "Public Health Wales counted 487 flu patients in hospital on 6 December, with visiting still limited across all Betsi Cadwaladr sites.",
       "tag": "Health"
-    },
-    {
-      "title": "Deeside snack maker Calbee signs deal to take its crisps across Europe",
-      "url": "https://www.deeside.com/deeside-snack-maker-calbee-signs-deal-to-take-its-crisps-across-europe/",
-      "date": "Sat, 19 Dec 2026 22:41:55 +0000",
-      "summary": "The Japanese-owned firm, which makes crisps and snacks on Deeside, has signed its first European partnership with Asia Express Food.",
-      "tag": "Business"
     }
   ]
 }
