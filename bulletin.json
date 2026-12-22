@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-22T07:30:47.535Z",
+  "updated": "2026-12-22T07:45:47.577Z",
   "stories": [
+    {
+      "title": "Sealand sees biggest rise in Flintshire’s council tax base",
+      "url": "https://www.deeside.com/sealand-sees-biggest-rise-in-flintshires-council-tax-base/",
+      "date": "Tue, 22 Dec 2026 07:39:54 +0000",
+      "summary": "The total for the county is up 0.36% for 2027/28, with the figure going up in 17 communities and down in 17.",
+      "tag": "Deeside in Data"
+    },
+    {
+      "title": "Deeside Toyota centre’s programme has helped more than 217 Welsh firms since 2020",
+      "url": "https://www.deeside.com/deeside-toyota-centres-programme-has-helped-more-than-217-welsh-firms-since-2020/",
+      "date": "Tue, 22 Dec 2026 07:34:38 +0000",
+      "summary": "The Toyota Lean Clusters Programme, run from Deeside with the Welsh Government, has worked with more than 1000 people across Wales.",
+      "tag": "Business"
+    },
     {
       "title": "‘We’re ready to go our side’: minister wants UK Government money for new Deeside station",
       "url": "https://www.deeside.com/were-ready-to-go-our-side-minister-wants-uk-government-money-for-new-deeside-station/",
@@ -21,20 +35,6 @@
       "date": "Mon, 21 Dec 2026 22:20:30 +0000",
       "summary": "North Wales has the highest regional rate in a separate survey, although the Welsh Government says the differences between regions are small.",
       "tag": "News"
-    },
-    {
-      "title": "Uniper says dropping Connah’s Quay power station has left investors with questions",
-      "url": "https://www.deeside.com/uniper-says-dropping-connahs-quay-power-station-has-left-investors-with-questions/",
-      "date": "Mon, 21 Dec 2026 22:18:48 +0000",
-      "summary": "The energy company says the HyNet review signals a move away from gas power stations fitted with carbon capture, such as the one it planned on Deeside.",
-      "tag": "News"
-    },
-    {
-      "title": "Wrexham to Bidston trains cancelled tonight after fault at Upton",
-      "url": "https://www.deeside.com/wrexham-to-bidston-trains-cancelled-tonight-after-fault-at-upton/",
-      "date": "Mon, 21 Dec 2026 18:27:13 +0000",
-      "summary": "Three trains on the Wrexham to Bidston line, which serves Shotton and Buckley, have been cancelled this evening after a fault on a train at Upton. Transport for Wales (TfW) said other trains may also be cancelled in both directions between Wrexham General and Bidston. It expects the disruption to last until 10pm. The cancelled",
-      "tag": "info"
     }
   ]
 }
