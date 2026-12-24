@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-24T09:15:47.741Z",
+  "updated": "2026-12-24T09:30:47.430Z",
   "stories": [
+    {
+      "title": "Welsh business confidence up four points in December after sharp November fall",
+      "url": "https://www.deeside.com/welsh-business-confidence-up-four-points-in-december-after-sharp-november-fall/",
+      "date": "Thu, 24 Dec 2026 09:28:48 +0000",
+      "summary": "Business confidence in Wales rose four points to 30 per cent in December, but only the East of England scored lower, according to Lloyds’ monthly survey of firms. Confidence across the UK was 46 per cent, up two points on November. The rise in Wales comes a month after confidence fell 28 points to 26",
+      "tag": "Business"
+    },
+    {
+      "title": "Power cut hits part of Gwespyr with supply due back by 11am",
+      "url": "https://www.deeside.com/power-cut-hits-part-of-gwespyr-with-supply-due-back-by-11am/",
+      "date": "Thu, 24 Dec 2026 09:26:09 +0000",
+      "summary": "Part of Gwespyr is without power this morning after an unplanned power cut, with SP Energy Networks aiming to restore supplies by 11am.",
+      "tag": "News"
+    },
     {
       "title": "North Wales ‘metro’ work to be slowed as money goes to other transport schemes, minister says",
       "url": "https://www.deeside.com/north-wales-metro-work-to-be-slowed-as-money-goes-to-other-transport-schemes-minister-says/",
@@ -20,20 +34,6 @@
       "url": "https://www.deeside.com/fourteen-trains-cancelled-on-wrexham-to-bidston-line-on-christmas-eve/",
       "date": "Thu, 24 Dec 2026 06:48:34 +0000",
       "summary": "Fourteen trains have been cancelled on the Wrexham to Bidston line today, Christmas Eve, because more trains than usual need repairs at the same time. Transport for Wales (TfW) expects disruption to last until 8.51pm, with seven trains cancelled in each direction. The line serves Shotton, Hawarden Bridge, Hawarden, Buckley, Penyffordd, Hope and Caergwrle. Trains",
-      "tag": "News"
-    },
-    {
-      "title": "Flint to Chester to take 45 minutes by bus when rail line closes",
-      "url": "https://www.deeside.com/flint-to-chester-to-take-45-minutes-by-bus-when-rail-line-closes/",
-      "date": "Thu, 24 Dec 2026 06:47:43 +0000",
-      "summary": "We compared bus and train times for Chester, Liverpool, Manchester, Bangor and London from 9 January.",
-      "tag": "info"
-    },
-    {
-      "title": "Number of Welsh speakers in Flintshire falls over 20 years, census figures show",
-      "url": "https://www.deeside.com/number-of-welsh-speakers-in-flintshire-falls-over-20-years-census-figures-show/",
-      "date": "Wed, 23 Dec 2026 23:29:29 +0000",
-      "summary": "A quarter of Flintshire children aged 3 to 15 could speak Welsh in 2021, down from 34% in 2001, with Mold highest and Deeside lowest.",
       "tag": "News"
     }
   ]
