@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-24T06:45:47.495Z",
+  "updated": "2026-12-24T07:00:47.697Z",
   "stories": [
+    {
+      "title": "Fourteen trains cancelled on Wrexham to Bidston line on Christmas Eve",
+      "url": "https://www.deeside.com/fourteen-trains-cancelled-on-wrexham-to-bidston-line-on-christmas-eve/",
+      "date": "Thu, 24 Dec 2026 06:48:34 +0000",
+      "summary": "Fourteen trains have been cancelled on the Wrexham to Bidston line today, Christmas Eve, because more trains than usual need repairs at the same time. Transport for Wales (TfW) expects disruption to last until 8.51pm, with seven trains cancelled in each direction. The line serves Shotton, Hawarden Bridge, Hawarden, Buckley, Penyffordd, Hope and Caergwrle. Trains",
+      "tag": "News"
+    },
+    {
+      "title": "Flint to Chester to take 45 minutes by bus when rail line closes",
+      "url": "https://www.deeside.com/flint-to-chester-to-take-45-minutes-by-bus-when-rail-line-closes/",
+      "date": "Thu, 24 Dec 2026 06:47:43 +0000",
+      "summary": "We compared bus and train times for Chester, Liverpool, Manchester, Bangor and London from 9 January.",
+      "tag": "info"
+    },
     {
       "title": "Number of Welsh speakers in Flintshire falls over 20 years, census figures show",
       "url": "https://www.deeside.com/number-of-welsh-speakers-in-flintshire-falls-over-20-years-census-figures-show/",
@@ -21,20 +35,6 @@
       "date": "Wed, 23 Dec 2026 22:32:20 +0000",
       "summary": "The Health and Social Care Committee's inquiry will look at access to care, treatment for severe cases and how services are planned and funded.",
       "tag": "News"
-    },
-    {
-      "title": "Mental health hospital admissions in north Wales up 17 per cent in a year",
-      "url": "https://www.deeside.com/mental-health-hospital-admissions-in-north-wales-up-17-per-cent-in-a-year/",
-      "date": "Wed, 23 Dec 2026 21:34:17 +0000",
-      "summary": "The rise at Betsi Cadwaladr was in people agreeing to go in, while the number held under the Mental Health Act fell.",
-      "tag": "News"
-    },
-    {
-      "title": "How long would an ambulance take to reach you? The north Wales figures",
-      "url": "https://www.deeside.com/how-long-would-an-ambulance-take-to-reach-you-the-north-wales-figures/",
-      "date": "Wed, 23 Dec 2026 18:33:51 +0000",
-      "summary": "New figures show slower responses to cardiac arrests, quicker ones to other emergencies, and long handovers at Wrexham Maelor.",
-      "tag": "Health"
     }
   ]
 }
