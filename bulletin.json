@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-25T22:45:47.467Z",
+  "updated": "2026-12-25T23:00:47.470Z",
   "stories": [
+    {
+      "title": "Boxing Day trains and buses: what is and isn’t running in Flintshire",
+      "url": "https://www.deeside.com/boxing-day-trains-and-buses-what-is-and-isnt-running-in-flintshire/",
+      "date": "Fri, 25 Dec 2026 22:58:54 +0000",
+      "summary": "No trains will run from any Flintshire station on Boxing Day, and there are no Arriva or Deeside Shuttle buses either. Transport for Wales (TfW) has no trains or rail replacement buses today, Saturday 26 December. That covers Flint, Shotton, Hawarden, Buckley and the rest of the Wrexham to Bidston line. Avanti West Coast does",
+      "tag": "News"
+    },
+    {
+      "title": "Met Office: Hawarden reached 15.1C on one of the mildest Christmas Days since 1920",
+      "url": "https://www.deeside.com/met-office-hawarden-reached-15-1c-on-one-of-the-mildest-christmas-days-since-1920/",
+      "date": "Fri, 25 Dec 2026 22:48:55 +0000",
+      "summary": "Hawarden came within 0.1C of the Welsh record for the warmest Christmas Day, which it already holds. The temperature there reached 15.1C today, the highest anywhere in Wales, according to the Met Office. The record is 15.2C, set in Hawarden on 25 December 2015. The UK record narrowly survived too. Topcliffe in North Yorkshire was",
+      "tag": "News"
+    },
     {
       "title": "Ysgol Trelawnyd pupils win Christian Aid Cymru award for work on global poverty",
       "url": "https://www.deeside.com/ysgol-trelawnyd-pupils-win-christian-aid-cymru-award-for-work-on-global-poverty/",
@@ -20,21 +34,7 @@
       "url": "https://www.deeside.com/hawarden-one-of-the-uks-warmest-places-on-christmas-day-morning/",
       "date": "Fri, 25 Dec 2026 11:16:50 +0000",
       "summary": "Hawarden has been one of the warmest places in the UK on Christmas Day, reaching 14C by late morning. It had already been 13.9C there at 1am, according to live readings published by Netweather. The warmest place on the site’s list by lunchtime was Topcliffe in North Yorkshire, at 15C. Hawarden already holds the Welsh",
-      "tag": "News"
-    },
-    {
-      "title": "Three drink drivers in custody after Christmas Eve night in Flintshire, police say",
-      "url": "https://www.deeside.com/three-drink-drivers-in-custody-after-christmas-eve-night-in-flintshire-police-say/",
-      "date": "Fri, 25 Dec 2026 07:44:44 +0000",
-      "summary": "Police in Flintshire attended 34 blue light emergencies overnight into Christmas Day, with officers also reporting three drink drivers in custody. North Wales Police’s South Flintshire team shared the figures in a Facebook post on Christmas morning. There were 15 of the most urgent incidents in the south of the county and 19 in the",
-      "tag": "Police"
-    },
-    {
-      "title": "First Minister and Flintshire MSs share their Christmas messages",
-      "url": "https://www.deeside.com/the-one-thing-the-first-minister-wants-you-to-do-for-a-neighbour-this-christmas/",
-      "date": "Thu, 24 Dec 2026 23:06:24 +0000",
-      "summary": "First Minister Rhun ap Iorwerth has asked people across Wales to call or visit older and vulnerable neighbours this Christmas. In his first Christmas Day message as First Minister, he also thanked everyone who is working while others celebrate. Mr ap Iorwerth said: For many of us, it’s a time to be with family and",
-      "tag": "News"
+      "tag": "info"
     }
   ]
 }
