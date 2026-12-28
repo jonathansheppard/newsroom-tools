@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-28T16:45:47.522Z",
+  "updated": "2026-12-28T17:00:47.654Z",
   "stories": [
+    {
+      "title": "Mold’s Theatr Clwyd named among UK’s top 10 architecture projects of 2026",
+      "url": "https://www.deeside.com/molds-theatr-clwyd-named-among-uks-top-10-architecture-projects-of-2026/",
+      "date": "Mon, 28 Dec 2026 16:59:50 +0000",
+      "summary": "Mold’s Theatr Clwyd has been named one of the top 10 UK architecture projects of 2026. The list was put together by Dezeen, an online architecture and design magazine, and the theatre is the only Welsh building on it. Dezeen picked out the new entrance, a three-storey glass extension on the front of the 1970s",
+      "tag": "News"
+    },
     {
       "title": "Ambulance service facing ‘exceptionally high’ demand across Wales",
       "url": "https://www.deeside.com/ambulance-service-facing-exceptionally-high-demand-across-wales/",
@@ -28,13 +35,6 @@
       "date": "Sun, 27 Dec 2026 23:32:43 +0000",
       "summary": "At least eight Flintshire projects have had £362,439 between them since 2022, but the money is now much harder to get.",
       "tag": "News"
-    },
-    {
-      "title": "Early Bidston to Wrexham train cancelled on Monday morning",
-      "url": "https://www.deeside.com/early-bidston-to-wrexham-train-cancelled-on-monday-morning/",
-      "date": "Sun, 27 Dec 2026 23:32:27 +0000",
-      "summary": "The 5.54am train from Bidston to Wrexham General has been cancelled on Monday, 28 December. Transport for Wales said more trains than usual need repairs at the same time. The line serves stations in Flintshire including Shotton, Hawarden and Buckley. Disruption is expected until 6.51am. Transport for Wales said it was working with suppliers to",
-      "tag": "info"
     }
   ]
 }
