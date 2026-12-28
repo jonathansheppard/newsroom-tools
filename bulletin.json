@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-28T11:00:47.681Z",
+  "updated": "2026-12-28T11:15:47.815Z",
   "stories": [
+    {
+      "title": "Ambulance service facing ‘exceptionally high’ demand across Wales",
+      "url": "https://www.deeside.com/ambulance-service-facing-exceptionally-high-demand-across-wales/",
+      "date": "Mon, 28 Dec 2026 11:12:15 +0000",
+      "summary": "The Welsh Ambulance Service has asked people not to ring 999 to find out when an ambulance will arrive, as it deals with exceptionally high levels of demand across Wales. Anyone already waiting for an ambulance is being told to call back only if the patient gets worse, or if they no longer need help.",
+      "tag": "News"
+    },
     {
       "title": "Wales Air Ambulance receives £2,500 from Nercwys Music Festival",
       "url": "https://www.deeside.com/wales-air-ambulance-receives-2500-from-nercwys-music-festival/",
@@ -28,13 +35,6 @@
       "date": "Sun, 27 Dec 2026 23:32:27 +0000",
       "summary": "The 5.54am train from Bidston to Wrexham General has been cancelled on Monday, 28 December. Transport for Wales said more trains than usual need repairs at the same time. The line serves stations in Flintshire including Shotton, Hawarden and Buckley. Disruption is expected until 6.51am. Transport for Wales said it was working with suppliers to",
       "tag": "info"
-    },
-    {
-      "title": "Flintshire Council facing ten complaints over Freedom of Information requests",
-      "url": "https://www.deeside.com/flintshire-council-facing-ten-complaints-over-freedom-of-information-requests/",
-      "date": "Sun, 27 Dec 2026 23:27:39 +0000",
-      "summary": "Eight have gone to the watchdog since mid-October, and one in five replies this year was late",
-      "tag": "Flintshire County Council"
     }
   ]
 }
