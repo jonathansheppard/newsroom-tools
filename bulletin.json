@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-28T07:30:48.151Z",
+  "updated": "2026-12-28T07:45:47.820Z",
   "stories": [
+    {
+      "title": "Wales Air Ambulance receives £2,500 from Nercwys Music Festival",
+      "url": "https://www.deeside.com/wales-air-ambulance-receives-2500-from-nercwys-music-festival/",
+      "date": "Mon, 28 Dec 2026 07:44:05 +0000",
+      "summary": "A music festival run by a Nercwys family raised £7,500 for good causes this year and is due back in spring 2028. Around 500 people went to Nercwys Music Festival in April, held in a five-acre field with live bands, food and a bar. Wales Air Ambulance received £2,500 from the event, while Shooting Star",
+      "tag": "News"
+    },
     {
       "title": "Power cut hits part of Flintshire with supply due back by 9am",
       "url": "https://www.deeside.com/power-cut-hits-part-of-flintshire-with-supply-due-back-by-9am/",
@@ -28,13 +35,6 @@
       "date": "Sun, 27 Dec 2026 23:27:39 +0000",
       "summary": "Eight have gone to the watchdog since mid-October, and one in five replies this year was late",
       "tag": "Flintshire County Council"
-    },
-    {
-      "title": "Welsh Labour claims budget cuts will hit buses, road repairs and rail fares",
-      "url": "https://www.deeside.com/welsh-labour-claims-budget-cuts-will-hit-buses-road-repairs-and-rail-fares/",
-      "date": "Sun, 27 Dec 2026 23:15:29 +0000",
-      "summary": "The party says bus funding, a council road repair scheme and the rail fare freeze have all lost out in the Plaid Cymru government's spending plans.",
-      "tag": "News"
     }
   ]
 }
