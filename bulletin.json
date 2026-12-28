@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-28T17:00:47.654Z",
+  "updated": "2026-12-28T17:15:48.046Z",
   "stories": [
+    {
+      "title": "Wrexham to Bidston line: how did we get here",
+      "url": "https://www.deeside.com/wrexham-to-bidston-line-how-did-we-get-here/",
+      "date": "Mon, 28 Dec 2026 17:04:53 +0000",
+      "summary": "From a late start for refurbished Tube trains to 14 cancellations on Christmas Eve: the line's problems, step by step.",
+      "tag": "info"
+    },
     {
       "title": "Mold’s Theatr Clwyd named among UK’s top 10 architecture projects of 2026",
       "url": "https://www.deeside.com/molds-theatr-clwyd-named-among-uks-top-10-architecture-projects-of-2026/",
@@ -23,17 +30,10 @@
       "tag": "News"
     },
     {
-      "title": "Power cut hits part of Flintshire with supply due back by 9am",
+      "title": "Updated: Power restored in Nannerch",
       "url": "https://www.deeside.com/power-cut-hits-part-of-flintshire-with-supply-due-back-by-9am/",
       "date": "Mon, 28 Dec 2026 06:24:56 +0000",
       "summary": "Part of Nannerch is without power this morning after an unplanned power cut, with SP Energy Networks aiming to restore supplies by 9am.",
-      "tag": "News"
-    },
-    {
-      "title": "Flintshire groups face tougher fight for green grants after 70% budget cut",
-      "url": "https://www.deeside.com/flintshire-groups-face-tougher-fight-for-green-grants-after-70-budget-cut/",
-      "date": "Sun, 27 Dec 2026 23:32:43 +0000",
-      "summary": "At least eight Flintshire projects have had £362,439 between them since 2022, but the money is now much harder to get.",
       "tag": "News"
     }
   ]
