@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-28T06:15:47.623Z",
+  "updated": "2026-12-28T06:30:48.567Z",
   "stories": [
+    {
+      "title": "Power cut hits part of Flintshire with supply due back by 9am",
+      "url": "https://www.deeside.com/power-cut-hits-part-of-flintshire-with-supply-due-back-by-9am/",
+      "date": "Mon, 28 Dec 2026 06:24:56 +0000",
+      "summary": "Part of Nannerch is without power this morning after an unplanned power cut, with SP Energy Networks aiming to restore supplies by 9am.",
+      "tag": "News"
+    },
     {
       "title": "Flintshire groups face tougher fight for green grants after 70% budget cut",
       "url": "https://www.deeside.com/flintshire-groups-face-tougher-fight-for-green-grants-after-70-budget-cut/",
@@ -27,13 +34,6 @@
       "url": "https://www.deeside.com/welsh-labour-claims-budget-cuts-will-hit-buses-road-repairs-and-rail-fares/",
       "date": "Sun, 27 Dec 2026 23:15:29 +0000",
       "summary": "The party says bus funding, a council road repair scheme and the rail fare freeze have all lost out in the Plaid Cymru government's spending plans.",
-      "tag": "News"
-    },
-    {
-      "title": "Flintshire shops face new tobacco sales ban from New Year’s Day",
-      "url": "https://www.deeside.com/flintshire-shops-face-new-tobacco-sales-ban-from-new-years-day/",
-      "date": "Sun, 27 Dec 2026 23:13:00 +0000",
-      "summary": "The new law means anyone born on or after 1 January 2009 can never legally be sold cigarettes or other tobacco, even after they turn 18.",
       "tag": "News"
     }
   ]
