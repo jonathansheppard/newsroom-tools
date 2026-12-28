@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T17:15:48.046Z",
+  "updated": "2026-12-28T17:30:47.788Z",
   "stories": [
     {
       "title": "Wrexham to Bidston line: how did we get here",
@@ -16,6 +16,13 @@
       "tag": "News"
     },
     {
+      "title": "Family creperie, coffee shop and bakery approved for empty Shotton shop",
+      "url": "https://www.deeside.com/family-creperie-coffee-shop-and-bakery-approved-for-empty-shotton-shop/",
+      "date": "Mon, 28 Dec 2026 16:15:56 +0000",
+      "summary": "Bake and Go Crepes will be mainly takeaway, serving sweet crepes, pastries and drinks at 61 Chester Road West.",
+      "tag": "Business"
+    },
+    {
       "title": "Ambulance service facing ‘exceptionally high’ demand across Wales",
       "url": "https://www.deeside.com/ambulance-service-facing-exceptionally-high-demand-across-wales/",
       "date": "Mon, 28 Dec 2026 11:12:15 +0000",
@@ -27,13 +34,6 @@
       "url": "https://www.deeside.com/wales-air-ambulance-receives-2500-from-nercwys-music-festival/",
       "date": "Mon, 28 Dec 2026 07:44:05 +0000",
       "summary": "A music festival run by a Nercwys family raised £7,500 for good causes this year and is due back in spring 2028. Around 500 people went to Nercwys Music Festival in April, held in a five-acre field with live bands, food and a bar. Wales Air Ambulance received £2,500 from the event, while Shooting Star",
-      "tag": "News"
-    },
-    {
-      "title": "Updated: Power restored in Nannerch",
-      "url": "https://www.deeside.com/power-cut-hits-part-of-flintshire-with-supply-due-back-by-9am/",
-      "date": "Mon, 28 Dec 2026 06:24:56 +0000",
-      "summary": "Part of Nannerch is without power this morning after an unplanned power cut, with SP Energy Networks aiming to restore supplies by 9am.",
       "tag": "News"
     }
   ]
