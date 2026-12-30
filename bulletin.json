@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-30T12:00:47.491Z",
+  "updated": "2026-12-30T12:15:47.507Z",
   "stories": [
+    {
+      "title": "Betsi Cadwaladr follow-up backlog keeps growing as two-year waits fall",
+      "url": "https://www.deeside.com/betsi-cadwaladr-follow-up-backlog-keeps-growing-as-two-year-waits-fall/",
+      "date": "Wed, 30 Dec 2026 12:07:43 +0000",
+      "summary": "More than 154,000 hospital patients in north Wales have waited over twice as long as they should for a follow-up appointment, and the number keeps rising. Someone told they would be seen again in three months, for example, would have waited more than six. Betsi Cadwaladr University Health Board, which runs Wrexham Maelor Hospital and",
+      "tag": "Health"
+    },
     {
       "title": "Flint Coastguard warns against using marine flares as fireworks this New Year",
       "url": "https://www.deeside.com/flint-coastguard-warns-against-using-marine-flares-as-fireworks-this-new-year/",
@@ -28,13 +35,6 @@
       "date": "Tue, 29 Dec 2026 23:04:45 +0000",
       "summary": "Hafod House in Gwernymynydd is already taking viewings while the country house is renovated.",
       "tag": "Business"
-    },
-    {
-      "title": "Snow possible on Welsh hills on New Year’s Day but rain forecast for Deeside",
-      "url": "https://www.deeside.com/snow-possible-on-welsh-hills-on-new-years-day-but-rain-forecast-for-deeside/",
-      "date": "Tue, 29 Dec 2026 23:01:02 +0000",
-      "summary": "Snow could fall on hills in parts of Wales on New Year’s Day, but the latest Met Office forecast for Hawarden shows rain showers. The Met Office says an area of low pressure may bring disruptive weather to parts of the UK on Friday, but it is not yet sure what path it will take.",
-      "tag": "News"
     }
   ]
 }
