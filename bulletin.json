@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-30T12:15:47.507Z",
+  "updated": "2026-12-30T12:30:47.575Z",
   "stories": [
+    {
+      "title": "Stinky but super-interesting: the science of poo at Chester Zoo",
+      "url": "https://www.deeside.com/stinky-but-super-interesting-the-science-of-poo-at-chester-zoo/",
+      "date": "Wed, 30 Dec 2026 12:18:48 +0000",
+      "summary": "Scientists at Chester Zoo collected 4,800 samples of animal poo this year to help work out which animals are ready to breed and which are pregnant. Another 2,000 samples were sent in by other zoos. The zoo’s lab has tested droppings from more than 50 zoos over the last two years, including one in the",
+      "tag": "News"
+    },
     {
       "title": "Betsi Cadwaladr follow-up backlog keeps growing as two-year waits fall",
       "url": "https://www.deeside.com/betsi-cadwaladr-follow-up-backlog-keeps-growing-as-two-year-waits-fall/",
@@ -28,13 +35,6 @@
       "date": "Tue, 29 Dec 2026 23:07:09 +0000",
       "summary": "The service took 1,224 emergency calls in 24 hours and wants people to use NHS 111 Wales if it isn't life-threatening.",
       "tag": "News"
-    },
-    {
-      "title": "Former Plas Hafod hotel near Mold to reopen as wedding venue next summer",
-      "url": "https://www.deeside.com/former-plas-hafod-hotel-near-mold-to-reopen-as-wedding-venue-next-summer/",
-      "date": "Tue, 29 Dec 2026 23:04:45 +0000",
-      "summary": "Hafod House in Gwernymynydd is already taking viewings while the country house is renovated.",
-      "tag": "Business"
     }
   ]
 }
