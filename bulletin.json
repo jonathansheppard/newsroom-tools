@@ -1,6 +1,20 @@
 {
-  "updated": "2027-01-01T11:15:47.317Z",
+  "updated": "2027-01-01T11:30:47.396Z",
   "stories": [
+    {
+      "title": "Complaints about Flintshire councillors hit record high",
+      "url": "https://www.deeside.com/complaints-about-flintshire-councillors-hit-record-high/",
+      "date": "Fri, 01 Jan 2027 11:24:11 +0000",
+      "summary": "Complaints about councillors’ conduct in Flintshire have hit a record high, and most were made by other councillors. The Public Services Ombudsman for Wales has received 15 complaints since the council year began, according to a report to Flintshire County Council’s Standards Committee. The Ombudsman looks into claims that councillors have broken the code of",
+      "tag": "Flintshire County Council"
+    },
+    {
+      "title": "New ice warning for Flintshire from 5pm today",
+      "url": "https://www.deeside.com/new-ice-warning-for-flintshire-from-5pm-today/",
+      "date": "Fri, 01 Jan 2027 11:22:57 +0000",
+      "summary": "Ice could make roads and pavements in Flintshire slippery again tonight and on Saturday morning, with a new yellow weather warning in force from 5pm today. The Met Office warning runs until 11am on Saturday 2 January and also covers Wrexham, Denbighshire, and Cheshire West and Chester. It follows a separate ice warning for Flintshire",
+      "tag": "News"
+    },
     {
       "title": "Flintshire shops face fines of up to £2,500 as new tobacco law start",
       "url": "https://www.deeside.com/flintshire-shops-face-fines-of-up-to-2500-as-new-tobacco-law-start/",
@@ -21,20 +35,6 @@
       "date": "Thu, 31 Dec 2026 23:44:08 +0000",
       "summary": "Junior and middle-grade doctors are planned for January and February, as the health board tries to cut 12-hour waits by the end of March.",
       "tag": "News"
-    },
-    {
-      "title": "Welsh Government aims to cut car miles by 12% as Welsh traffic hits record",
-      "url": "https://www.deeside.com/welsh-government-aims-to-cut-car-miles-by-12-as-welsh-traffic-hits-record/",
-      "date": "Thu, 31 Dec 2026 23:41:23 +0000",
-      "summary": "Figures show 1,118 million vehicle miles on Flintshire's roads in 2025 as a new Welsh climate plan sets a 12% car miles target.",
-      "tag": "News"
-    },
-    {
-      "title": "Gronant man jailed for stealing car in Prestatyn",
-      "url": "https://www.deeside.com/gronant-man-jailed-for-stealing-car-in-prestatyn/",
-      "date": "Thu, 31 Dec 2026 15:36:28 +0000",
-      "summary": "A Gronant man has been jailed for 42 weeks after stealing a car from outside a property in Prestatyn. Christopher Malcolm Bell, 37, of Llys Owen, Gronant, appeared at Llandudno Magistrates’ Court on Wednesday 23 December. He took the white Peugeot 208 from Victoria Park Avenue in the early hours of 12 December. North Wales",
-      "tag": "Police"
     }
   ]
 }
