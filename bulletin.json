@@ -1,11 +1,18 @@
 {
-  "updated": "2027-01-01T21:45:47.836Z",
+  "updated": "2027-01-01T22:00:47.407Z",
   "stories": [
     {
-      "title": "A55 reopens westbound at Broughton after collision",
+      "title": "Mold or Flint? Senior councillors need training to tell them apart, councillor says",
+      "url": "https://www.deeside.com/mold-or-flint-senior-councillors-need-training-to-tell-them-apart-councillor-says/",
+      "date": "Fri, 01 Jan 2027 21:52:39 +0000",
+      "summary": "A motion wants cabinet members trained on the difference, an apology to both towns and the Mold plan withdrawn until it is corrected.",
+      "tag": "Flintshire County Council"
+    },
+    {
+      "title": "Second A55 closure of the day as collision shuts road between Holywell and Caerwys",
       "url": "https://www.deeside.com/a55-closed-in-both-directions-at-broughton-after-collision/",
       "date": "Fri, 01 Jan 2027 17:36:24 +0000",
-      "summary": "The A55 westbound has reopened between the Posthouse and Broughton after a collision closed the road in both directions this evening. Traffic Wales said at 6.53pm: Westbound now open. It had said at 5.18pm that the A55 was shut both ways between junction 36 at Broughton and junction 38 at the Posthouse. The collision was",
+      "summary": "The A55 westbound is closed between Holywell and Caerwys this evening after a collision. Traffic Wales said at 8.49pm that the road was shut between junction 32 at Holywell and junction 31 at Caerwys. Drivers are being told to allow extra travel time. It is the second time the A55 in Flintshire has been closed",
       "tag": "News"
     },
     {
@@ -28,13 +35,6 @@
       "date": "Fri, 01 Jan 2027 11:24:11 +0000",
       "summary": "Complaints about councillors’ conduct in Flintshire have hit a record high, and most were made by other councillors. The Public Services Ombudsman for Wales has received 15 complaints since the council year began, according to a report to Flintshire County Council’s Standards Committee. The Ombudsman looks into claims that councillors have broken the code of",
       "tag": "Flintshire County Council"
-    },
-    {
-      "title": "New ice warning for Flintshire from 5pm today",
-      "url": "https://www.deeside.com/new-ice-warning-for-flintshire-from-5pm-today/",
-      "date": "Fri, 01 Jan 2027 11:22:57 +0000",
-      "summary": "Ice could make roads and pavements in Flintshire slippery again tonight and on Saturday morning, with a new yellow weather warning in force from 5pm today. The Met Office warning runs until 11am on Saturday 2 January and also covers Wrexham, Denbighshire, and Cheshire West and Chester. It follows a separate ice warning for Flintshire",
-      "tag": "News"
     }
   ]
 }
