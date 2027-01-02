@@ -1,6 +1,20 @@
 {
-  "updated": "2027-01-02T08:00:47.486Z",
+  "updated": "2027-01-02T08:15:47.399Z",
   "stories": [
+    {
+      "title": "Icy conditions on the A55 as police warn north Wales roads are ‘particularly dangerous’",
+      "url": "https://www.deeside.com/icy-conditions-on-the-a55-as-police-warn-north-wales-roads-are-particularly-dangerous/",
+      "date": "Sat, 02 Jan 2027 08:14:26 +0000",
+      "summary": "Drivers across north Wales are being told to travel only if their journey is necessary, with police warning that road conditions are particularly dangerous this morning. North Wales Police issued the message on Saturday after collisions closed parts of the A55 last night and this morning. The force asked people to please take care and",
+      "tag": "News"
+    },
+    {
+      "title": "Surprise test of Flint’s emergency rest centre finds staffing could be stronger",
+      "url": "https://www.deeside.com/surprise-test-of-flints-emergency-rest-centre-finds-staffing-could-be-stronger/",
+      "date": "Sat, 02 Jan 2027 08:04:01 +0000",
+      "summary": "A surprise test of the emergency rest centre at the Jade Jones Pavilion in Flint found staffing could be stronger, a report on how Flintshire prepares for major incidents says. Rest centres are where residents would be taken if they had to leave their homes in an emergency. The test was held alongside a fire",
+      "tag": "News"
+    },
     {
       "title": "Mold or Flint? Senior councillors need training to tell them apart, councillor says",
       "url": "https://www.deeside.com/mold-or-flint-senior-councillors-need-training-to-tell-them-apart-councillor-says/",
@@ -20,20 +34,6 @@
       "url": "https://www.deeside.com/a55-closed-in-both-directions-at-broughton-after-collision/",
       "date": "Fri, 01 Jan 2027 17:36:24 +0000",
       "summary": "The A55 westbound has reopened between Holywell and Caerwys after a collision closed the road this evening. Traffic Wales said at 8.49pm that the road was shut between junction 32 at Holywell and junction 31 at Caerwys. The closure was no longer listed on its website at 10.51pm. It was the second time the A55",
-      "tag": "News"
-    },
-    {
-      "title": "Energy bills rise 26% today as 47,000 Flintshire homes wait for £100 payment",
-      "url": "https://www.deeside.com/energy-bills-rise-26-today-as-47000-flintshire-homes-wait-for-100-payment/",
-      "date": "Fri, 01 Jan 2027 12:56:32 +0000",
-      "summary": "Energy bills go up by 26 per cent for a typical household today, with more than 47,000 Flintshire homes due £100 towards the cost from 18 January. A household paying by direct debit for gas and electricity will now pay the equivalent of £2,166 a year, up from £1,723, under the price cap set by",
-      "tag": "News"
-    },
-    {
-      "title": "Betsi, school closures and a lesson in telling Mold from Flint: here’s what councillors will discuss on Thursday",
-      "url": "https://www.deeside.com/betsi-school-closures-and-a-lesson-in-telling-mold-from-flint-heres-what-councillors-will-discuss-on-thursday/",
-      "date": "Fri, 01 Jan 2027 12:05:50 +0000",
-      "summary": "School closures, estate management charges and confidence in the health board are among nine motions going before Flintshire councillors on Thursday. The meeting of the full council, where every councillor can vote, starts at 10.30am on 7 January. Five of the motions were put on the agenda by councillors using a rule that lets them",
       "tag": "News"
     }
   ]
