@@ -1,6 +1,13 @@
 {
-  "updated": "2027-01-02T09:00:47.413Z",
+  "updated": "2027-01-02T09:15:47.347Z",
   "stories": [
+    {
+      "title": "Councillors to vote on taking Flintshire school closures off cabinet",
+      "url": "https://www.deeside.com/councillors-to-vote-on-taking-flintshire-school-closures-off-cabinet/",
+      "date": "Sat, 02 Jan 2027 09:13:13 +0000",
+      "summary": "Cabinet is due to decide the future of four Catholic schools in Mold, Flint and Saltney in January or February.",
+      "tag": "Flintshire County Council"
+    },
     {
       "title": "Icy conditions on the A55 as police warn north Wales roads are ‘particularly dangerous’",
       "url": "https://www.deeside.com/icy-conditions-on-the-a55-as-police-warn-north-wales-roads-are-particularly-dangerous/",
@@ -27,13 +34,6 @@
       "url": "https://www.deeside.com/dee-estuary-wildlife-site-rated-unfavourable-over-mercury-but-left-out-of-latest-check/",
       "date": "Fri, 01 Jan 2027 20:53:34 +0000",
       "summary": "A review of marine protection in Wales is under way, while a joint check of the cross-border estuary is still being developed.",
-      "tag": "News"
-    },
-    {
-      "title": "A55 reopens between Holywell and Caerwys after collision",
-      "url": "https://www.deeside.com/a55-closed-in-both-directions-at-broughton-after-collision/",
-      "date": "Fri, 01 Jan 2027 17:36:24 +0000",
-      "summary": "The A55 westbound has reopened between Holywell and Caerwys after a collision closed the road this evening. Traffic Wales said at 8.49pm that the road was shut between junction 32 at Holywell and junction 31 at Caerwys. The closure was no longer listed on its website at 10.51pm. It was the second time the A55",
       "tag": "News"
     }
   ]
